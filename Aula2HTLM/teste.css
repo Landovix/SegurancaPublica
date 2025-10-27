@@ -1,0 +1,14 @@
+.centro{
+    text-align: center;
+}
+.centro img{
+    width: 540px;
+    height: 675px;
+}
+footer{
+    height: 60px;
+    width: auto;
+    background-color: antiquewhite;
+    text-align: center;
+    color: black;
+}
